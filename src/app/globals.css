@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+:root {
+  --color-forest-green: #263b2d;
+  --color-deep-green: #1f3327;
+  --color-muted-olive: #78836a;
+  --color-olive-text: #4e5842;
+  --color-terracotta: #b66b4e;
+  --color-terracotta-text: #954e33;
+  --color-warm-ivory: #f7f4ed;
+  --color-sand-beige: #e8e1d5;
+  --color-white: #ffffff;
+  --color-charcoal: #292a26;
+  --color-warm-gray: #5e5d57;
+  --color-warm-gray-muted: #77766f;
+  --color-soft-beige: #ddd7ca;
+}
+
+@theme inline {
+  --color-forest: var(--color-forest-green);
+  --color-deep: var(--color-deep-green);
+  --color-olive: var(--color-muted-olive);
+  --color-olive-text: var(--color-olive-text);
+  --color-terracotta: var(--color-terracotta);
+  --color-terracotta-text: var(--color-terracotta-text);
+  --color-ivory: var(--color-warm-ivory);
+  --color-sand: var(--color-sand-beige);
+  --color-surface: var(--color-white);
+  --color-charcoal: var(--color-charcoal);
+  --color-warm-gray: var(--color-warm-gray);
+  --color-warm-gray-muted: var(--color-warm-gray-muted);
+  --color-border-beige: var(--color-soft-beige);
+
+  --font-serif: var(--font-lora), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-dm-sans), -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: light;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body {
+  background-color: var(--color-warm-ivory);
+  color: var(--color-charcoal);
+  font-family: var(--font-sans);
+  line-height: 1.65;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom non-blue focus ring for WCAG 2.2 AA compliance */
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--color-forest-green);
+  outline-offset: 2px;
+}
+
+/* Dark surface focus ring override */
+.dark-surface
+  :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline-color: var(--color-warm-ivory);
+}
+
+/* Editorial fluid typography helpers */
+.heading-hero {
+  font-family: var(--font-serif);
+  font-size: clamp(2.05rem, 1.5rem + 2.35vw, 3.45rem);
+  line-height: 1.14;
+  letter-spacing: -0.02em;
+  font-weight: 600;
+}
+
+.heading-section {
+  font-family: var(--font-serif);
+  font-size: clamp(1.65rem, 1.35rem + 1.25vw, 2.4rem);
+  line-height: 1.2;
+  letter-spacing: -0.012em;
+  font-weight: 600;
+}
+
+.heading-card {
+  font-family: var(--font-serif);
+  font-size: clamp(1.1875rem, 1.08rem + 0.45vw, 1.375rem);
+  line-height: 1.32;
+  font-weight: 600;
+}
+
+.editorial-prose {
+  max-width: 65ch;
+}
+
+/* Subtle custom selection using brand colors (no blue) */
+::selection {
+  background-color: #263b2d;
+  color: #f7f4ed;
+}
