@@ -1,6 +1,5 @@
 import type { MetadataRoute } from "next";
 import { siteConfig } from "@/data/site-config";
-import { getPublicJobs } from "@/data/jobs";
 import { destinationCountries } from "@/data/countries";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -9,10 +8,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes = [
     "/",
     "/tentang-kami",
-    "/lowongan",
     "/negara-tujuan",
     "/prosedur-penempatan",
-    "/perlindungan-pmi",
     "/galeri",
     "/faq",
     "/kontak",
@@ -24,13 +21,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: path === "/" ? 1 : 0.8,
   }));
 
-  const jobRoutes = getPublicJobs().map((job) => ({
-    url: `${baseUrl}/lowongan/${job.slug}`,
-    lastModified: new Date(job.lastVerifiedAt),
-    changeFrequency: "weekly" as const,
-    priority: job.publicationStatus === "published" ? 0.8 : 0.4,
-  }));
-
   const countryRoutes = destinationCountries.map((country) => ({
     url: `${baseUrl}/negara-tujuan/${country.slug}`,
     lastModified: new Date(country.lastReviewedAt),
@@ -38,5 +28,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
-  return [...staticRoutes, ...jobRoutes, ...countryRoutes];
+  return [...staticRoutes, ...countryRoutes];
 }

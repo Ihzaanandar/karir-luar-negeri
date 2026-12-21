@@ -1,12 +1,10 @@
 import {
-  AlertCircle,
   Clock,
   ExternalLink,
   Mail,
   MapPin,
   MessageCircle,
   Phone,
-  ShieldCheck,
 } from "lucide-react";
 import { siteConfig } from "@/data/site-config";
 import { buildMetadata } from "@/lib/seo";
@@ -48,27 +46,7 @@ export default function ContactPage() {
       />
 
       <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 sm:py-12 lg:px-8">
-
-        {siteConfig.verificationStatus === "pending" && (
-          <div className="mt-6 flex items-start gap-3 rounded-lg border border-[#B66B4E]/40 bg-white p-4 sm:p-5 text-sm">
-            <AlertCircle
-              className="mt-0.5 h-5 w-5 shrink-0 text-[#954E33]"
-              aria-hidden="true"
-            />
-            <div>
-              <p className="font-semibold text-[#292A26]">
-                Informasi Kontak Resmi Menunggu Pengisian Manajemen Perusahaan
-              </p>
-              <p className="mt-1 text-[#5E5D57]">
-                Nomor WhatsApp, telepon kantor, alamat email, dan titik lokasi
-                Google Maps tidak diisi dengan data fiktif dan akan diaktifkan
-                segera setelah dikonfirmasi oleh pengelola resmi perusahaan.
-              </p>
-            </div>
-          </div>
-        )}
-
-        <div className="mt-8 grid grid-cols-1 gap-8 lg:grid-cols-12">
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
           {/* Contact Details List */}
           <div className="space-y-4 lg:col-span-7">
             <div className="rounded-lg border border-[#DDD7CA] bg-white p-6">
@@ -181,7 +159,7 @@ export default function ContactPage() {
             </div>
           </div>
 
-          {/* Operational Hours & Safety Notice */}
+          {/* Operational Hours */}
           <div className="space-y-6 lg:col-span-5">
             <div className="rounded-lg border border-[#DDD7CA] bg-white p-6">
               <div className="flex items-center gap-2.5 text-[#263B2D]">
@@ -221,29 +199,6 @@ export default function ContactPage() {
                   </p>
                 )}
               </div>
-            </div>
-
-            <div className="rounded-lg border border-[#DDD7CA] bg-[#E8E1D5]/55 p-6">
-              <div className="flex items-center gap-2 text-[#263B2D]">
-                <ShieldCheck className="h-5 w-5" aria-hidden="true" />
-                <h2 className="font-serif text-base font-semibold text-[#292A26]">
-                  Verifikasi Sebelum Berkomunikasi
-                </h2>
-              </div>
-              <p className="mt-2 text-sm leading-relaxed text-[#5E5D57]">
-                Jangan pernah mengirimkan foto KTP, paspor, atau mentransfer
-                biaya kepada pihak yang mengaku petugas melalui nomor yang tidak
-                tercantum di halaman resmi perusahaan atau portal{" "}
-                <a
-                  href={siteConfig.legalitas.officialVerificationUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="font-medium text-[#263B2D] underline underline-offset-4"
-                >
-                  SISKOP2MI
-                </a>
-                .
-              </p>
             </div>
           </div>
         </div>

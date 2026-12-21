@@ -34,16 +34,16 @@ export const faqItems: FaqItem[] = [
   {
     id: "faq-persyaratan-1",
     category: "Persyaratan",
-    question: "Berapa batas usia minimal untuk bekerja ke luar negeri sebagai PMI?",
+    question: "Berapa rentang usia peserta untuk belajar dan bekerja ke luar negeri?",
     answer:
-      "Mengacu pada Undang-Undang Nomor 18 Tahun 2017 tentang Pelindungan Pekerja Migran Indonesia, usia minimal calon PMI adalah 18 tahun pada saat mendaftar. Namun, beberapa negara tujuan atau jenis pekerjaan tertentu dapat menetapkan batas usia minimal lebih tinggi (misalnya 20 atau 21 tahun).",
+      "Persyaratan usia peserta berada pada rentang 19 – 48 tahun pada saat pendaftaran, disesuaikan dengan ketentuan negara tujuan serta jenis posisi yang dibuka.",
   },
   {
     id: "faq-persyaratan-2",
     category: "Persyaratan",
-    question: "Apakah seluruh posisi pekerjaan mewajibkan sertifikat bahasa asing?",
+    question: "Dokumen apa saja yang wajib disiapkan peserta?",
     answer:
-      "Persyaratan bahasa bergantung pada negara tujuan dan jenis pekerjaan. Misalnya, skema penempatan ke Jepang, Korea Selatan, atau Jerman umumnya mensyaratkan tingkat kemampuan bahasa resmi negara tersebut melalui pelatihan dan ujian sebelum keberangkatan.",
+      "Peserta wajib memiliki e-KTP, Kartu Keluarga (KK), dan Akta Kelahiran dengan data kependudukan yang sinkron di Dukcapil, serta paspor yang masih berlaku dan surat keterangan status perkawinan bila relevan.",
   },
   {
     id: "faq-prosedur-1",

@@ -141,7 +141,7 @@ export function PlacementStepperClient({
                 href="/prosedur-penempatan"
                 className="inline-flex min-h-[44px] items-center gap-1.5 text-sm font-medium text-[#263B2D] hover:underline underline-offset-4"
               >
-                <span>Lihat 9 Tahapan &amp; Biaya Lengkap</span>
+                <span>Lihat Seluruh Tahapan &amp; Persyaratan</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
             )}

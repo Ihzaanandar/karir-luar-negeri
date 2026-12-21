@@ -26,11 +26,11 @@ export default function NotFound() {
             <span>Kembali ke Beranda</span>
           </Link>
           <Link
-            href="/lowongan"
+            href="/tentang-kami"
             className="inline-flex min-h-[44px] items-center gap-2 rounded-md border border-[#263B2D] px-5 py-2.5 text-sm font-medium text-[#263B2D] transition-colors hover:bg-[#263B2D] hover:text-[#F7F4ED]"
           >
             <Briefcase className="h-4 w-4" aria-hidden="true" />
-            <span>Lihat Lowongan</span>
+            <span>Tentang Kami</span>
           </Link>
           <Link
             href="/negara-tujuan"

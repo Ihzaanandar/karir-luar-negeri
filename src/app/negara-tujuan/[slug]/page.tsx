@@ -13,13 +13,10 @@ import {
   Train,
 } from "lucide-react";
 import { destinationCountries, getCountryBySlug } from "@/data/countries";
-import { getPublicJobsByCountry } from "@/data/jobs";
 import { buildMetadata } from "@/lib/seo";
 import { formatDateID } from "@/lib/utils";
 import { Breadcrumb } from "@/components/ui/Breadcrumb";
-import { JobCard } from "@/components/jobs/JobCard";
 import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
-import { EmptyState } from "@/components/ui/EmptyState";
 
 export function generateStaticParams() {
   return destinationCountries.map((country) => ({
@@ -61,8 +58,6 @@ export default async function CountryDetailPage({
   if (!country) {
     notFound();
   }
-
-  const relatedJobs = getPublicJobsByCountry(country.slug);
 
   return (
     <div className="bg-[#F7F4ED] py-10 sm:py-14">
@@ -296,44 +291,6 @@ export default async function CountryDetailPage({
             <p className="mt-3 text-xs text-[#5E5D57]">
               Tanggal peninjauan informasi: {formatDateID(country.lastReviewedAt)}
             </p>
-          </div>
-        </section>
-
-        {/* Related Jobs */}
-        <section className="mt-12">
-          <div className="flex flex-wrap items-end justify-between gap-4">
-            <div>
-              <h2 className="heading-section text-[#292A26]">
-                Lowongan Terkait di {country.name}
-              </h2>
-              <p className="mt-1 text-sm text-[#5E5D57]">
-                Daftar posisi yang terhubung dengan wilayah penempatan{" "}
-                {country.name}.
-              </p>
-            </div>
-            <Link
-              href="/lowongan"
-              className="text-sm font-medium text-[#263B2D] hover:underline underline-offset-4"
-            >
-              Semua Lowongan &rarr;
-            </Link>
-          </div>
-
-          <div className="mt-6">
-            {relatedJobs.length > 0 ? (
-              <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-                {relatedJobs.map((job) => (
-                  <JobCard key={job.id} job={job} />
-                ))}
-              </div>
-            ) : (
-              <EmptyState
-                title={`Belum Ada Lowongan Aktif untuk ${country.name}`}
-                description="Saat ini belum terdapat posisi terbuka untuk negara tujuan ini. Silakan konsultasikan dengan tim kami untuk menanyakan jadwal pembukaan perekrutan berikutnya."
-                actionLabel="Lihat Negara Lainnya"
-                actionHref="/negara-tujuan"
-              />
-            )}
           </div>
         </section>
 

@@ -24,14 +24,14 @@ const SLIDES: HeroSlide[] = [
     id: "konsultasi",
     tabLabel: "01 · Konsultasi",
     eyebrow: "Pendampingan Terbuka",
-    title: "Penjelasan Kontrak, Syarat & Biaya Sebelum Berangkat",
+    title: "Penjelasan Kontrak, Syarat & Estimasi Proses Sebelum Berangkat",
     description:
       "Calon pekerja dan keluarga diajak memahami rincian pekerjaan secara utuh tanpa registrasi akun atau unggah dokumen online.",
     imageSrc: "/images/hero/hero-consultation.jpg",
     imageAlt:
-      "Konsultasi persiapan kerja luar negeri yang hangat dan terbuka bagi calon pekerja Indonesia",
+      "Konsultasi persiapan belajar dan kerja luar negeri yang hangat dan terbuka",
     href: "/prosedur-penempatan",
-    ctaLabel: "Pelajari 9 Tahapan",
+    ctaLabel: "Pelajari Tahapan",
     Icon: MessageSquareText,
   },
   {
@@ -51,7 +51,7 @@ const SLIDES: HeroSlide[] = [
     id: "perlindungan",
     tabLabel: "03 · Perlindungan",
     eyebrow: "Edukasi Anti-Calo",
-    title: "Verifikasi Izin SIP3MI & SIP2MI Secara Mandiri",
+    title: "Verifikasi Legalitas & Pengaduan Resmi Pemerintah",
     description:
       "Kenali ciri penipuan perekrutan ilegal dan akses langsung saluran pengaduan resmi KP2MI (0800-1000) serta SISKOP2MI.",
     imageSrc: "/images/company/office-consultation.jpg",

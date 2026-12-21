@@ -35,10 +35,10 @@ export default function CountriesPage() {
             </p>
             <div className="mt-4 flex flex-wrap gap-2 border-t border-[#DDD7CA] pt-3">
               <Link
-                href="/lowongan"
+                href="/prosedur-penempatan"
                 className="inline-flex items-center gap-1 text-xs font-semibold text-[#263B2D] hover:underline underline-offset-4"
               >
-                <span>Lihat Lowongan</span>
+                <span>Prosedur &amp; Persyaratan</span>
                 <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
               </Link>
               <span className="text-[#DDD7CA]">|</span>

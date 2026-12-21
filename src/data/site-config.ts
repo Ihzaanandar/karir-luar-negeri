@@ -8,11 +8,11 @@ import type { SiteConfig } from "@/types/company";
  * hukum fiktif.
  */
 export const siteConfig: SiteConfig = {
-  brandName: "Layanan Informasi Penempatan Kerja Luar Negeri",
-  shortName: "Portal Informasi P3MI",
-  legalEntityName: null,
+  brandName: "LokerMancaNegara",
+  shortName: "LokerMancaNegara",
+  legalEntityName: "LokerMancaNegara",
   tagline:
-    "Informasi resmi penempatan Pekerja Migran Indonesia secara prosedural, transparan, dan bertanggung jawab.",
+    "Informasi belajar dan bekerja di luar negeri melalui proses yang transparan dan bertanggung jawab.",
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://example.org",
   verificationStatus: "pending",
   logoPath: "/images/icons/logo-mark.svg",

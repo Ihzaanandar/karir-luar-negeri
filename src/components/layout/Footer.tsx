@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { AlertTriangle, ExternalLink, Mail, MapPin, Phone, ShieldCheck } from "lucide-react";
+import { Mail, MapPin, Phone } from "lucide-react";
 import { siteConfig } from "@/data/site-config";
 import { getWhatsAppHref } from "@/lib/whatsapp";
 
@@ -15,35 +15,6 @@ export function Footer() {
   return (
     <footer className="dark-surface border-t border-[#263B2D] bg-[#1F3327] text-[#F7F4ED]">
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
-        {/* Peringatan Penipuan Banner */}
-        <div className="mb-10 rounded-lg border border-[#B66B4E]/45 bg-[#263B2D] p-4 sm:p-5">
-          <div className="flex flex-col gap-3 sm:flex-row sm:items-start">
-            <AlertTriangle
-              className="h-5 w-5 shrink-0 text-[#E5A992] sm:mt-0.5"
-              aria-hidden="true"
-            />
-            <div className="text-sm leading-relaxed text-[#E8E1D5]">
-              <p className="font-serif font-semibold text-[#F7F4ED]">
-                Peringatan Kewaspadaan Penipuan Lowongan Kerja Luar Negeri
-              </p>
-              <p className="mt-1">
-                Perusahaan tidak pernah melayani pendaftaran melalui calo perorangan,
-                transfer biaya ke rekening pribadi, ataupun keberangkatan menggunakan
-                visa kunjungan/turis. Selalu verifikasi legalitas P3MI secara resmi di{" "}
-                <a
-                  href={siteConfig.legalitas.officialVerificationUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="font-medium text-[#F7F4ED] underline underline-offset-4 hover:text-[#E8E1D5]"
-                >
-                  portal resmi SISKOP2MI
-                </a>
-                .
-              </p>
-            </div>
-          </div>
-        </div>
-
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-12">
           {/* Profil Singkat */}
           <div className="lg:col-span-4">
@@ -60,21 +31,9 @@ export function Footer() {
                   {siteConfig.legalEntityName ?? siteConfig.shortName}
                 </p>
                 <p className="text-xs text-[#E8E1D5]/80">
-                  Penempatan Tenaga Kerja Indonesia
+                  Informasi Belajar &amp; Kerja Luar Negeri
                 </p>
               </div>
-            </div>
-            <p className="mt-4 text-sm leading-relaxed text-[#E8E1D5]/90">
-              {siteConfig.tagline}
-            </p>
-            <div className="mt-4 inline-flex items-start gap-2 rounded-md border border-[#F7F4ED]/15 bg-[#263B2D]/70 px-3 py-2 text-xs text-[#E8E1D5]">
-              <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-[#C5CEBA]" aria-hidden="true" />
-              <span>
-                Status Legalitas:{" "}
-                {siteConfig.legalitas.sip3miNumber
-                  ? `SIP3MI ${siteConfig.legalitas.sip3miNumber}`
-                  : "Menunggu verifikasi data izin resmi perusahaan"}
-              </span>
             </div>
           </div>
 
@@ -92,11 +51,6 @@ export function Footer() {
               <li>
                 <Link href="/tentang-kami" className="inline-block py-1 hover:text-white hover:underline underline-offset-4">
                   Tentang Kami
-                </Link>
-              </li>
-              <li>
-                <Link href="/lowongan" className="inline-block py-1 hover:text-white hover:underline underline-offset-4">
-                  Lowongan Kerja
                 </Link>
               </li>
               <li>
@@ -129,25 +83,9 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/perlindungan-pmi" className="inline-block py-1 hover:text-white hover:underline underline-offset-4">
-                  Perlindungan PMI
-                </Link>
-              </li>
-              <li>
                 <Link href="/faq" className="inline-block py-1 hover:text-white hover:underline underline-offset-4">
                   Pertanyaan Umum (FAQ)
                 </Link>
-              </li>
-              <li>
-                <a
-                  href={siteConfig.legalitas.officialVerificationUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 py-1 hover:text-white hover:underline underline-offset-4"
-                >
-                  <span>Cek P3MI di SISKOP2MI</span>
-                  <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
-                </a>
               </li>
             </ul>
           </div>
@@ -230,12 +168,6 @@ export function Footer() {
               className="py-1 text-[#E8E1D5] hover:text-white hover:underline underline-offset-4"
             >
               Kebijakan Privasi
-            </Link>
-            <Link
-              href="/perlindungan-pmi"
-              className="py-1 text-[#E8E1D5] hover:text-white hover:underline underline-offset-4"
-            >
-              Pusat Pengaduan Resmi
             </Link>
           </div>
         </div>

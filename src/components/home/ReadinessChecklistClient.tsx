@@ -13,34 +13,34 @@ interface ChecklistItem {
 
 const READINESS_ITEMS: ChecklistItem[] = [
   {
-    id: "ktp-kk",
-    label: "e-KTP & Kartu Keluarga (KK) dengan data sinkron di Dukcapil",
-    tip: "Pastikan nama dan tanggal lahir sama persis di KTP, KK, Akta Kelahiran, dan Ijazah.",
+    id: "usia",
+    label: "Usia peserta berada pada rentang 19 – 48 tahun",
+    tip: "Mengacu pada ketentuan peserta untuk jalur belajar dan kerja di luar negeri.",
+  },
+  {
+    id: "ktp-kk-akte",
+    label: "Memiliki e-KTP, KK, dan Akta Kelahiran yang sinkron di Dukcapil",
+    tip: "Pastikan nama dan tanggal lahir sama persis di e-KTP, Kartu Keluarga, dan Akta Kelahiran.",
+  },
+  {
+    id: "paspor",
+    label: "Paspor yang masih berlaku",
+    tip: "Pastikan masa berlaku paspor mencukupi untuk proses pengajuan visa kerja.",
+  },
+  {
+    id: "status-perkawinan",
+    label: "Surat keterangan status perkawinan (Buku Nikah / Akta Cerai bila relevan)",
+    tip: "Disiapkan sebagai bagian dari dokumen administrasi utama peserta.",
   },
   {
     id: "izin-keluarga",
-    label: "Persetujuan tertulis dari Orang Tua / Suami / Istri / Wali",
-    tip: "Dukungan dan surat izin keluarga merupakan syarat wajib penempatan prosedural.",
-  },
-  {
-    id: "ijazah",
-    label: "Ijazah pendidikan terakhir & dokumen identitas asli",
-    tip: "Siapkan dokumen asli untuk verifikasi tatap muka (jangan diunggah ke website sembarangan).",
-  },
-  {
-    id: "kesehatan",
-    label: "Kondisi fisik & mental siap menjalani Medical Check-Up resmi",
-    tip: "Pemeriksaan kesehatan dilakukan di fasilitas medis yang diakui negara tujuan.",
-  },
-  {
-    id: "bahasa-paspor",
-    label: "Kesiapan mengikuti pelatihan bahasa/kompetensi & pengurusan paspor",
-    tip: "Paspor dapat diurus menggunakan rekomendasi resmi setelah tahapan awal terpenuhi.",
+    label: "Persetujuan keluarga & kesiapan Medical Check-Up resmi",
+    tip: "Dukungan keluarga dan hasil pemeriksaan medis menentukan kelayakan keberangkatan.",
   },
 ];
 
 export function ReadinessChecklistClient() {
-  const [checkedIds, setCheckedIds] = useState<string[]>(["ktp-kk"]);
+  const [checkedIds, setCheckedIds] = useState<string[]>(["usia"]);
 
   function toggleItem(id: string) {
     setCheckedIds((prev) =>

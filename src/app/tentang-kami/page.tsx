@@ -1,8 +1,6 @@
 import Link from "next/link";
 import {
-  AlertCircle,
   CheckCircle2,
-  ExternalLink,
   MapPin,
   ShieldCheck,
 } from "lucide-react";
@@ -32,22 +30,22 @@ export default function AboutPage() {
           <div className="rounded-2xl border border-[#DDD7CA] bg-white p-5 shadow-sm">
             <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#4E5842]">
               <ShieldCheck className="h-4 w-4 text-[#263B2D]" aria-hidden="true" />
-              <span>Verifikasi Independen</span>
+              <span>Komitmen Layanan</span>
             </div>
             <p className="mt-2 font-serif text-lg font-semibold text-[#292A26]">
-              SIP3MI &amp; SIP2MI Terbuka
+              LokerMancaNegara
             </p>
             <p className="mt-1 text-xs leading-relaxed text-[#5E5D57]">
-              Status badan hukum dan izin perekrutan selalu dapat diperiksa
-              langsung pada portal resmi pemerintah.
+              Pendampingan informasi belajar dan bekerja di luar negeri secara
+              terbuka dan bertanggung jawab.
             </p>
             <div className="mt-4 border-t border-[#DDD7CA] pt-3">
-              <a
-                href="#legalitas"
+              <Link
+                href="/kontak"
                 className="text-xs font-semibold text-[#263B2D] hover:underline underline-offset-4"
               >
-                Lihat Dossier Legalitas &darr;
-              </a>
+                Hubungi Kami &rarr;
+              </Link>
             </div>
           </div>
         }
@@ -209,43 +207,17 @@ export default function AboutPage() {
             </p>
           </div>
 
-          {siteConfig.legalitas.licenseStatus === "pending_verification" && (
-            <div className="mt-6 flex items-start gap-3 rounded-lg border border-[#B66B4E]/40 bg-[#F7F4ED] p-4 sm:p-5">
-              <AlertCircle
-                className="mt-0.5 h-5 w-5 shrink-0 text-[#954E33]"
-                aria-hidden="true"
-              />
-              <div className="text-sm leading-relaxed text-[#292A26]">
-                <p className="font-semibold">
-                  Status Verifikasi Dokumen Perusahaan: Menunggu Konfirmasi
-                </p>
-                <p className="mt-1 text-[#5E5D57]">
-                  Website ini belum mencantumkan klaim izin aktif karena nomor
-                  SIP3MI, akta badan hukum, dan alamat kantor resmi masih
-                  menunggu pengisian dan verifikasi oleh manajemen perusahaan.
-                </p>
-              </div>
-            </div>
-          )}
-
           {/* Data Legalitas Terverifikasi */}
-          <div className="mt-8 grid grid-cols-1 gap-8 lg:grid-cols-12">
-            <div className="rounded-lg border border-[#DDD7CA] bg-[#F7F4ED] p-6 lg:col-span-7">
+          <div className="mt-8">
+            <div className="rounded-xl border border-[#DDD7CA] bg-[#F7F4ED] p-6 sm:p-8">
               <h3 className="font-serif text-lg font-semibold text-[#292A26]">
                 Identitas &amp; Dokumen Perusahaan
               </h3>
               <dl className="mt-4 divide-y divide-[#DDD7CA] text-sm">
                 <div className="py-3 sm:grid sm:grid-cols-3 sm:gap-4">
-                  <dt className="font-medium text-[#5E5D57]">Nama Badan Hukum</dt>
+                  <dt className="font-medium text-[#5E5D57]">Nama Perusahaan</dt>
                   <dd className="mt-1 font-medium text-[#292A26] sm:col-span-2 sm:mt-0">
                     {siteConfig.legalEntityName ?? "Belum dikonfirmasi"}
-                  </dd>
-                </div>
-                <div className="py-3 sm:grid sm:grid-cols-3 sm:gap-4">
-                  <dt className="font-medium text-[#5E5D57]">Nomor SIP3MI</dt>
-                  <dd className="mt-1 font-medium text-[#292A26] sm:col-span-2 sm:mt-0">
-                    {siteConfig.legalitas.sip3miNumber ??
-                      "Menunggu verifikasi nomor izin"}
                   </dd>
                 </div>
                 <div className="py-3 sm:grid sm:grid-cols-3 sm:gap-4">
@@ -278,43 +250,6 @@ export default function AboutPage() {
                 </div>
               </dl>
             </div>
-
-            <div className="flex flex-col justify-between rounded-lg border border-[#DDD7CA] bg-[#E8E1D5]/45 p-6 lg:col-span-5">
-              <div>
-                <div className="flex items-center gap-2 text-[#263B2D]">
-                  <ShieldCheck className="h-5 w-5" aria-hidden="true" />
-                  <h3 className="font-serif text-lg font-semibold text-[#292A26]">
-                    Memahami Perbedaan SIP3MI &amp; SIP2MI
-                  </h3>
-                </div>
-                <div className="mt-4 space-y-3 text-sm leading-relaxed text-[#5E5D57]">
-                  <p>
-                    <strong className="text-[#292A26]">SIP3MI:</strong>{" "}
-                    {companyProfile.legalitasExplanation.sip3miDefinition}
-                  </p>
-                  <p>
-                    <strong className="text-[#292A26]">SIP2MI:</strong>{" "}
-                    {companyProfile.legalitasExplanation.sip2miDefinition}
-                  </p>
-                  <p>{companyProfile.legalitasExplanation.verificationGuidance}</p>
-                </div>
-              </div>
-
-              <div className="mt-6">
-                <a
-                  href={siteConfig.legalitas.officialVerificationUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-md bg-[#263B2D] px-5 py-2.5 text-sm font-medium text-[#F7F4ED] transition-colors hover:bg-[#1F3327]"
-                >
-                  <span>Periksa Legalitas Perusahaan</span>
-                  <ExternalLink className="h-4 w-4" aria-hidden="true" />
-                </a>
-                <p className="mt-2 text-center text-xs text-[#5E5D57]">
-                  Membuka direktori resmi P3MI di siskop2mi.bp2mi.go.id
-                </p>
-              </div>
-            </div>
           </div>
         </div>
       </section>
@@ -328,8 +263,8 @@ export default function AboutPage() {
                 Ingin Berkonsultasi atau Memastikan Informasi Perusahaan?
               </h2>
               <p className="mt-2 text-sm leading-relaxed text-[#5E5D57]">
-                Hubungi kontak resmi perusahaan atau lihat daftar lowongan yang
-                tersedia saat ini.
+                Hubungi kontak resmi perusahaan atau jelajahi panduan negara
+                tujuan kami.
               </p>
             </div>
             <div className="flex flex-wrap gap-3">
@@ -339,10 +274,10 @@ export default function AboutPage() {
                 unconfiguredLabel="Halaman Kontak Resmi"
               />
               <Link
-                href="/lowongan"
+                href="/negara-tujuan"
                 className="inline-flex min-h-[44px] items-center rounded-md border border-[#DDD7CA] bg-[#F7F4ED] px-5 py-2.5 text-sm font-medium text-[#292A26] hover:bg-[#E8E1D5]"
               >
-                Lihat Lowongan
+                Lihat Negara Tujuan
               </Link>
             </div>
           </div>

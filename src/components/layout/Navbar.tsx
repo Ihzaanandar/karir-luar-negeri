@@ -12,7 +12,6 @@ import {
   HelpCircle,
   Menu,
   MessageCircle,
-  ShieldCheck,
   X,
 } from "lucide-react";
 import { siteConfig } from "@/data/site-config";
@@ -29,14 +28,8 @@ const INFO_SUBLINKS = [
   {
     href: "/prosedur-penempatan",
     label: "Prosedur & Persyaratan",
-    desc: "Alur 9 tahap & transparansi biaya",
+    desc: "Alur tahapan & persyaratan dokumen",
     Icon: FileCheck2,
-  },
-  {
-    href: "/perlindungan-pmi",
-    label: "Perlindungan PMI",
-    desc: "Hak pekerja, anti-penipuan & pengaduan",
-    Icon: ShieldCheck,
   },
   {
     href: "/faq",
@@ -139,7 +132,7 @@ export function Navbar() {
               {siteConfig.legalEntityName ?? siteConfig.shortName}
             </span>
             <span className="block truncate text-[11px] font-medium tracking-wide text-[#5E5D57]">
-              Penempatan PMI Prosedural
+              Panduan &amp; Informasi Resmi
             </span>
           </div>
         </Link>
@@ -152,7 +145,6 @@ export function Navbar() {
           {[
             { href: "/", label: "Beranda" },
             { href: "/tentang-kami", label: "Tentang Kami" },
-            { href: "/lowongan", label: "Lowongan Kerja" },
           ].map((item) => {
             const active = isActiveLink(item.href);
             return (
@@ -328,7 +320,6 @@ export function Navbar() {
             {[
               { href: "/", label: "Beranda" },
               { href: "/tentang-kami", label: "Tentang Kami" },
-              { href: "/lowongan", label: "Lowongan Kerja" },
             ].map((item) => (
               <Link
                 key={item.href}
