@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, ExternalLink, Globe2 } from "lucide-react";
+import { ArrowRight, Globe2 } from "lucide-react";
 import { destinationCountries } from "@/data/countries";
 import { buildMetadata } from "@/lib/seo";
 import { PageHeader } from "@/components/layout/PageHeader";
@@ -41,16 +41,6 @@ export default function CountriesPage() {
                 <span>Prosedur &amp; Persyaratan</span>
                 <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
               </Link>
-              <span className="text-[#DDD7CA]">|</span>
-              <a
-                href="https://siskop2mi.bp2mi.go.id/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 text-xs font-medium text-[#5E5D57] hover:text-[#263B2D] hover:underline underline-offset-4"
-              >
-                <span>Portal SISKOP2MI</span>
-                <ExternalLink className="h-3 w-3" aria-hidden="true" />
-              </a>
             </div>
           </div>
         }
