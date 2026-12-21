@@ -48,8 +48,8 @@ const BENEFIT_GRID = [
     Icon: FileCheck2,
   },
   {
-    title: "Panduan 5 Negara Tujuan",
-    desc: "Dilengkapi informasi budaya kerja, aturan ketenagakerjaan, serta alamat resmi KBRI/KDEI.",
+    title: "Cakupan Negara & Bidang Luas",
+    desc: "Eropa (General/Skilled Worker, Plantation), US (Resto/Hospitality), Jepang (Hotel, Pertanian, Peternakan), dan Korea Selatan (Pabrik di Busan).",
     Icon: Compass,
   },
   {
@@ -95,8 +95,10 @@ export default function HomePage() {
 
             <p className="editorial-prose mt-5 text-base leading-relaxed text-[#5E5D57] sm:text-lg">
               Kami membantu Anda memperoleh informasi peluang belajar dan bekerja
-              di luar negeri—termasuk Jepang, Taiwan, Korea Selatan, Jerman, dan
-              Malaysia—melalui proses yang transparan dan bertanggung jawab.
+              di luar negeri—meliputi kawasan Eropa (UK, Belanda, Jerman, Ceko,
+              Slovakia, Polandia, Bulgaria, dll.), Amerika Serikat (US), Jepang,
+              serta Korea Selatan (Busan)—melalui proses yang transparan dan
+              bertanggung jawab.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-3.5">

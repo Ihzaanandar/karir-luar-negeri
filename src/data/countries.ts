@@ -2,17 +2,186 @@ import type { DestinationCountry } from "@/types/country";
 
 export const destinationCountries: DestinationCountry[] = [
   {
+    slug: "eropa-barat-uk",
+    name: "Eropa Barat & UK",
+    officialName: "Eropa Barat & Inggris (UK, Belanda, Jerman)",
+    region: "Eropa Barat",
+    heroImage: "/images/countries/jerman.jpg",
+    heroImageAlt:
+      "Pemandangan kawasan kota modern di Eropa Barat (Jerman, Belanda, dan Inggris)",
+    programConfirmedByCompany: true,
+    shortDescription:
+      "Cakupan penempatan meliputi Inggris (UK), Belanda, dan Jerman pada bidang General Worker, Skilled Worker, dan Plantation.",
+    description:
+      "Wilayah Eropa Barat termasuk Inggris (UK), Belanda, dan Jerman menawarkan peluang kerja terstruktur pada sektor General Worker, Skilled Worker, serta Plantation (perkebunan/agrikultur). Setiap penempatan mengikuti ketentuan visa kerja resmi serta standar keselamatan dan jam kerja Eropa.",
+    generalInfo: {
+      capital: "London / Amsterdam / Berlin",
+      language: "Bahasa Inggris / Belanda / Jerman",
+      currency: "GBP (Pound Sterling) & EUR (Euro)",
+      timezone: "UTC+0 hingga UTC+1",
+      climate: "Sedang dengan empat musim",
+    },
+    jobSectors: [
+      "General Worker",
+      "Skilled Worker",
+      "Plantation",
+    ],
+    workOpportunities:
+      "Kesempatan kerja terbuka untuk tenaga kerja umum (General Worker), tenaga terampil bersertifikat/berpengalaman (Skilled Worker), serta sektor perkebunan dan pertanian modern (Plantation) di Inggris, Belanda, dan Jerman.",
+    workCulture: [
+      "Ketepatan waktu, disiplin keselamatan kerja, dan pemisahan jelas antara jam kerja dan waktu istirahat sangat dihargai.",
+      "Komunikasi kerja berlangsung profesional, langsung, dan mengacu pada kontrak tertulis.",
+    ],
+    laborRegulations: [
+      "Upah, jam kerja mingguan, dan hak cuti mengikuti undang-undang ketenagakerjaan masing-masing negara di Eropa Barat dan Inggris.",
+      "Peserta bekerja menggunakan visa kerja resmi dan kontrak yang disepakati sebelum keberangkatan.",
+    ],
+    healthAndSafety: [
+      "Lingkungan kerja mematuhi standar Keselamatan dan Kesehatan Kerja (K3) Eropa serta perlindungan medis sesuai ketentuan negara penempatan.",
+    ],
+    transportation:
+      "Didukung jaringan kereta regional, bus antarwilayah, dan transportasi umum yang tertata baik.",
+    embassyInfo: {
+      name: "Perwakilan RI (KBRI London / Den Haag / Berlin)",
+      address: "Lehrter Straße 16–17, 10557 Berlin, Jerman (KBRI Berlin)",
+      phone: null,
+      website: "https://kemlu.go.id/berlin",
+    },
+    officialSources: [
+      {
+        label: "KBRI Berlin",
+        url: "https://kemlu.go.id/berlin",
+      },
+      {
+        label: "KBRI London",
+        url: "https://kemlu.go.id/london",
+      },
+    ],
+    lastReviewedAt: "2026-12-21",
+  },
+  {
+    slug: "eropa-tengah-timur",
+    name: "Eropa Tengah & Timur",
+    officialName: "Eropa Tengah & Timur (Ceko, Slovakia, Polandia, Bulgaria, dll.)",
+    region: "Eropa Tengah & Timur",
+    heroImage: "/images/countries/eropa-tengah-timur.jpg",
+    heroImageAlt:
+      "Pemandangan kota bersejarah dan sungai di kawasan Eropa Tengah dan Timur",
+    programConfirmedByCompany: true,
+    shortDescription:
+      "Meliputi Republik Ceko, Slovakia, Polandia, Bulgaria, dan sekitarnya untuk posisi General Worker, Skilled Worker, serta Plantation.",
+    description:
+      "Negara-negara Eropa Tengah dan Timur seperti Republik Ceko, Slovakia, Polandia, Bulgaria, dan wilayah sekitarnya memiliki kebutuhan tenaga kerja aktif pada bidang General Worker, Skilled Worker, dan Plantation dengan prosedur visa kerja resmi.",
+    generalInfo: {
+      capital: "Praha / Bratislava / Warsawa / Sofia",
+      language: "Bahasa setempat & Bahasa Inggris dasar",
+      currency: "CZK / EUR / PLN / BGN",
+      timezone: "UTC+1 hingga UTC+2",
+      climate: "Empat musim (musim panas hangat, musim dingin sejuk hingga bersalju)",
+    },
+    jobSectors: [
+      "General Worker",
+      "Skilled Worker",
+      "Plantation",
+    ],
+    workOpportunities:
+      "Permintaan tenaga kerja mencakup sektor industri umum (General Worker), keahlian teknis (Skilled Worker), serta perkebunan dan pertanian (Plantation) di Ceko, Slovakia, Polandia, Bulgaria, dan negara Eropa sekitarnya.",
+    workCulture: [
+      "Mengutamakan tanggung jawab kerja, kerja sama tim di lapangan, serta kepatuhan terhadap jadwal shift.",
+      "Adaptasi terhadap empat musim dan lingkungan kerja multinasional menjadi nilai tambah bagi peserta.",
+    ],
+    laborRegulations: [
+      "Kontrak kerja dan jam kerja tunduk pada peraturan ketenagakerjaan Uni Eropa / negara tujuan setempat.",
+      "Pekerja wajib memiliki izin tinggal dan izin kerja resmi sesuai negara penempatan.",
+    ],
+    healthAndSafety: [
+      "Pemeriksaan kesehatan pra-keberangkatan dan kepatuhan penggunaan perlengkapan keselamatan kerja (APD) di area industri maupun perkebunan.",
+    ],
+    transportation:
+      "Tersedia jaringan trem, bus kota, dan kereta antarkota yang menghubungkan kawasan industri dan permukiman.",
+    embassyInfo: {
+      name: "Perwakilan RI (KBRI Praha / Bratislava / Warsawa / Sofia)",
+      address: "Nad Buďánkami II 1944/7, 150 00 Praha 5, Republik Ceko (KBRI Praha)",
+      phone: null,
+      website: "https://kemlu.go.id/prague",
+    },
+    officialSources: [
+      {
+        label: "KBRI Praha",
+        url: "https://kemlu.go.id/prague",
+      },
+      {
+        label: "KBRI Warsawa",
+        url: "https://kemlu.go.id/warsaw",
+      },
+    ],
+    lastReviewedAt: "2026-12-21",
+  },
+  {
+    slug: "amerika-serikat",
+    name: "Amerika Serikat (US)",
+    officialName: "Amerika Serikat (United States)",
+    region: "Amerika Utara",
+    heroImage: "/images/countries/amerika-serikat.jpg",
+    heroImageAlt: "Pemandangan kawasan perkotaan modern di Amerika Serikat",
+    programConfirmedByCompany: true,
+    shortDescription:
+      "Peluang kerja sektor Restoran dan Hospitality (Resto / Hospitality) di Amerika Serikat melalui prosedur resmi.",
+    description:
+      "Amerika Serikat membuka peluang penempatan pada bidang Restoran dan Hospitality (Resto / Hospitality) bagi kandidat yang memenuhi kualifikasi kerja dan persyaratan visa resmi.",
+    generalInfo: {
+      capital: "Washington, D.C.",
+      language: "Bahasa Inggris",
+      currency: "Dolar Amerika Serikat (USD)",
+      timezone: "UTC-5 hingga UTC-8",
+      climate: "Beragam (empat musim di sebagian besar negara bagian)",
+    },
+    jobSectors: [
+      "Resto / Hospitality",
+      "Layanan Dapur & Kuliner",
+      "Pelayanan Tamu",
+    ],
+    workOpportunities:
+      "Bidang Restoran dan Hospitality mencakup pelayanan pelanggan, operasional dapur, serta dukungan layanan perhotelan/restoran sesuai kebutuhan pemberi kerja di Amerika Serikat.",
+    workCulture: [
+      "Pelayanan ramah, cekatan, komunikasi jelas, dan standar kebersihan pangan yang tinggi menjadi prioritas utama.",
+      "Ketepatan waktu pergantian shift dan kerja tim sangat diperhatikan di industri hospitality.",
+    ],
+    laborRegulations: [
+      "Jam kerja, upah per jam/bulanan, serta ketentuan lembur mengacu pada aturan ketenagakerjaan federal dan negara bagian Amerika Serikat.",
+      "Keberangkatan hanya dilakukan dengan visa kerja resmi yang sesuai kategori penempatan.",
+    ],
+    healthAndSafety: [
+      "Penerapan standar kebersihan dapur, keselamatan kerja hospitality, dan pemeriksaan medis sesuai ketentuan.",
+    ],
+    transportation:
+      "Bergantung kota penempatan; kota besar memiliki metro dan bus umum, sementara area tertentu mengandalkan transportasi lokal atau akomodasi dekat lokasi kerja.",
+    embassyInfo: {
+      name: "Kedutaan Besar Republik Indonesia (KBRI) Washington, D.C.",
+      address: "2020 Massachusetts Avenue NW, Washington, D.C. 20036, USA",
+      phone: null,
+      website: "https://kemlu.go.id/washington",
+    },
+    officialSources: [
+      {
+        label: "KBRI Washington, D.C.",
+        url: "https://kemlu.go.id/washington",
+      },
+    ],
+    lastReviewedAt: "2026-12-21",
+  },
+  {
     slug: "jepang",
     name: "Jepang",
     officialName: "Jepang (Japan)",
     region: "Asia Timur",
     heroImage: "/images/countries/jepang.jpg",
     heroImageAlt: "Pemandangan kawasan perkotaan modern di Tokyo, Jepang",
-    programConfirmedByCompany: false,
+    programConfirmedByCompany: true,
     shortDescription:
-      "Negara dengan sektor manufaktur presisi, perawatan lansia (kaigo), konstruksi, dan perhotelan melalui skema resmi seperti SSW (Tokutei Ginou) dan Pemagangan.",
+      "Penempatan di Jepang berfokus pada bidang Resource Hotel (perhotelan/resort), Pertanian, dan Peternakan.",
     description:
-      "Jepang menjadi salah satu tujuan kerja formal yang memiliki kerangka hukum ketenagakerjaan ketat bagi pekerja asing. Penempatan resmi mengacu pada skema pemerintah seperti Specified Skilled Worker (SSW / Tokutei Ginou) maupun skema pemagangan terstruktur sesuai ketentuan kedua negara.",
+      "Jepang merupakan negara tujuan dengan standar kerja yang rapi dan aman. Fokus penempatan kami di Jepang meliputi sektor Resource Hotel (operasional hotel & resort), Pertanian, dan Peternakan sesuai ketentuan kontrak dan izin kerja resmi.",
     generalInfo: {
       capital: "Tokyo",
       language: "Bahasa Jepang",
@@ -21,30 +190,25 @@ export const destinationCountries: DestinationCountry[] = [
       climate: "Empat musim (semi, panas, gugur, dingin)",
     },
     jobSectors: [
-      "Perawatan Lansia (Caregiver / Kaigo)",
-      "Manufaktur Mesin & Komponen Industri",
-      "Pengolahan Makanan & Minuman",
-      "Konstruksi & Pemeliharaan Gedung",
-      "Perhotelan & Kebersihan Bangunan",
+      "Resource Hotel",
+      "Pertanian",
+      "Peternakan",
     ],
     workOpportunities:
-      "Permintaan tenaga kerja terampil di Jepang didorong oleh struktur demografi dan kebutuhan tenaga kerja formal. Kandidat umumnya memerlukan penguasaan bahasa Jepang dasar (JLPT N4 / JFT-Basic A2) serta sertifikat keterampilan sesuai bidang.",
+      "Kebutuhan tenaga kerja di Jepang terbuka luas untuk pengelolaan fasilitas hotel dan resort (Resource Hotel), budidaya pertanian modern, serta operasional peternakan di berbagai prefektur.",
     workCulture: [
-      "Menjunjung tinggi ketepatan waktu, disiplin kerja, dan kepatuhan terhadap prosedur keselamatan (SOP).",
-      "Komunikasi kerja mengutamakan kesantunan, tanggung jawab tim, serta pelaporan kendala sejak dini.",
-      "Kepatuhan terhadap aturan tempat tinggal, pemilahan sampah, dan tata tertib lingkungan sangat diperhatikan.",
+      "Menjunjung tinggi ketepatan waktu, kerapian (5S), kesantunan dalam pelayanan, serta kepatuhan terhadap SOP.",
+      "Kerja sama tim dan pelaporan kondisi kerja secara jujur sangat dihargai.",
     ],
     laborRegulations: [
       "Upah minimum ditetapkan per prefektur berdasarkan undang-undang ketenagakerjaan Jepang dan berlaku setara bagi pekerja asing maupun lokal.",
-      "Jam kerja standar umumnya 8 jam per hari atau 40 jam per minggu, dengan ketentuan upah lembur resmi.",
-      "Pekerja formal diikutsertakan dalam asuransi kesehatan, asuransi ketenagakerjaan, dan program pensiun sesuai status visa.",
+      "Jam kerja standar umumnya 8 jam per hari atau 40 jam per minggu, disertai ketentuan lembur resmi.",
     ],
     healthAndSafety: [
-      "Wajib menjalani pemeriksaan kesehatan pra-keberangkatan dan pemeriksaan berkala di tempat kerja.",
-      "Pemerintah Jepang menerapkan standar Keselamatan dan Kesehatan Kerja (K3) ketat di pabrik, fasilitas perawatan, dan proyek.",
+      "Wajib menjalani pemeriksaan kesehatan pra-keberangkatan serta mematuhi standar K3 di lingkungan hotel, lahan pertanian, maupun peternakan.",
     ],
     transportation:
-      "Didukung jaringan kereta api, kereta bawah tanah (subway), dan bus kota yang tepat waktu. Banyak perusahaan menyediakan tempat tinggal dekat lokasi kerja atau bantuan biaya transportasi.",
+      "Didukung jaringan kereta api dan bus yang tepat waktu; pada area pertanian/peternakan atau resort umumnya tersedia akses asrama dekat lokasi kerja.",
     embassyInfo: {
       name: "Kedutaan Besar Republik Indonesia (KBRI) Tokyo",
       address: "5-2-9 Higashi Gotanda, Shinagawa-ku, Tokyo 141-0022, Jepang",
@@ -53,122 +217,50 @@ export const destinationCountries: DestinationCountry[] = [
     },
     officialSources: [
       {
-        label: "Kementerian Pelindungan Pekerja Migran Indonesia (KP2MI)",
-        url: "https://kp2mi.go.id/",
-      },
-      {
         label: "Portal Resmi KBRI Tokyo",
         url: "https://kemlu.go.id/tokyo",
       },
-      {
-        label: "Portal SISKOP2MI",
-        url: "https://siskop2mi.bp2mi.go.id/",
-      },
     ],
-    lastReviewedAt: "2026-12-20",
-  },
-  {
-    slug: "taiwan",
-    name: "Taiwan",
-    officialName: "Taiwan",
-    region: "Asia Timur",
-    heroImage: "/images/countries/taiwan.jpg",
-    heroImageAlt: "Pemandangan kawasan kota Taipei dengan gedung Taipei 101 di Taiwan",
-    programConfirmedByCompany: false,
-    shortDescription:
-      "Tujuan utama sektor manufaktur elektronik, permesinan, perawatan panti jompo, serta perawat rumah tangga dengan regulasi kontrak kerja terstandarisasi.",
-    description:
-      "Taiwan memiliki jumlah Pekerja Migran Indonesia yang besar pada sektor formal maupun perawatan. Seluruh penempatan prosedural diatur melalui perjanjian kerja tertulis, asuransi kesehatan nasional (NHI), dan pengawasan otoritas ketenagakerjaan setempat.",
-    generalInfo: {
-      capital: "Taipei",
-      language: "Bahasa Mandarin (Hokkien di sebagian wilayah)",
-      currency: "Dolar Baru Taiwan (TWD)",
-      timezone: "UTC+8 (lebih cepat 1 jam dari WIB)",
-      climate: "Subtropis (musim panas lembap, musim dingin sejuk)",
-    },
-    jobSectors: [
-      "Operator Manufaktur & Elektronik",
-      "Perawat Panti Jompo & Institusi Kesehatan",
-      "Perawat Lansia / Keluarga (Caregiver)",
-      "Konstruksi & Industri Logam",
-    ],
-    workOpportunities:
-      "Kesempatan kerja tersedia secara berkala bagi kandidat yang memenuhi syarat usia, kesehatan, serta pembekalan bahasa Mandarin dasar. Setiap penawaran kerja wajib melewati verifikasi dokumen perwakilan RI (KDEI Taipei).",
-    workCulture: [
-      "Lingkungan pabrik memiliki target produksi terukur dan aturan keselamatan kerja yang tegas.",
-      "Untuk sektor perawatan, kesabaran, ketelitian merawat lansia, serta komunikasi bahasa Mandarin dasar sangat menentukan kenyamanan kerja.",
-    ],
-    laborRegulations: [
-      "Pekerja sektor formal dilindungi Undang-Undang Standar Ketenagakerjaan Taiwan termasuk ketentuan upah minimum bulanan, lembur, dan hari libur.",
-      "Pekerja berhak mendapatkan jaminan asuransi kesehatan nasional (National Health Insurance / NHI) dan asuransi tenaga kerja.",
-      "Tersedia layanan pengaduan ketenagakerjaan 24 jam (saluran 1955 di Taiwan) dengan layanan bahasa Indonesia.",
-    ],
-    healthAndSafety: [
-      "Pemeriksaan kesehatan awal dan berkala di Taiwan menjadi syarat perpanjangan izin kerja.",
-      "Pekerja formal diwajibkan memakai alat pelindung diri sesuai standar pabrik atau fasilitas perawatan.",
-    ],
-    transportation:
-      "Kota-kota utama memiliki sistem MRT, kereta cepat, bus umum, dan kereta api reguler yang terintegrasi dengan kartu elektronik.",
-    embassyInfo: {
-      name: "Kantor Dagang dan Ekonomi Indonesia (KDEI) Taipei",
-      address: "6F, No. 550, Rui Guang Road, Neihu District, Taipei 114, Taiwan",
-      phone: null,
-      website: "https://www.kdei-taipei.org",
-    },
-    officialSources: [
-      {
-        label: "KDEI Taipei",
-        url: "https://www.kdei-taipei.org",
-      },
-      {
-        label: "Portal SISKOP2MI",
-        url: "https://siskop2mi.bp2mi.go.id/",
-      },
-    ],
-    lastReviewedAt: "2026-12-20",
+    lastReviewedAt: "2026-12-21",
   },
   {
     slug: "korea-selatan",
-    name: "Korea Selatan",
-    officialName: "Republik Korea (Korea Selatan)",
+    name: "Korea Selatan (Busan)",
+    officialName: "Republik Korea — Kawasan Industri Busan",
     region: "Asia Timur",
     heroImage: "/images/countries/korea-selatan.jpg",
-    heroImageAlt: "Arsitektur bersejarah di Seoul, Korea Selatan",
-    programConfirmedByCompany: false,
+    heroImageAlt: "Pemandangan kawasan kota di Korea Selatan",
+    programConfirmedByCompany: true,
     shortDescription:
-      "Penempatan sektor manufaktur, perikanan, konstruksi, dan jasa dengan perlindungan undang-undang ketenagakerjaan serta standar upah minimum nasional.",
+      "Penempatan tenaga kerja sektor Pabrik dan Manufaktur di kawasan industri Busan, Korea Selatan.",
     description:
-      "Penempatan tenaga kerja Indonesia ke Korea Selatan dikenal melalui skema antarpemerintah (G-to-G EPS) yang dikelola langsung oleh pemerintah serta skema khusus profesional tertentu. Informasi ini membantu calon pekerja memahami kerangka kerja dan peraturannya secara akurat.",
+      "Busan merupakan kota pelabuhan dan pusat industri utama di Korea Selatan. Penempatan berfokus pada sektor pabrik dan manufaktur di Busan dengan kontrak kerja resmi dan perlindungan hukum ketenagakerjaan Korea Selatan.",
     generalInfo: {
-      capital: "Seoul",
+      capital: "Seoul (Lokasi penempatan utama: Busan)",
       language: "Bahasa Korea",
       currency: "Won Korea Selatan (KRW)",
       timezone: "UTC+9 (lebih cepat 2 jam dari WIB)",
-      climate: "Empat musim dengan musim dingin bersalju",
+      climate: "Empat musim (pesisir Busan relatif lebih sejuk)",
     },
     jobSectors: [
-      "Manufaktur Industri",
-      "Perikanan & Kelautan",
-      "Konstruksi",
-      "Pertanian & Peternakan",
-      "Perhotelan / Layanan (skema tertentu)",
+      "Pabrik & Manufaktur (Busan)",
+      "Produksi Industri",
     ],
     workOpportunities:
-      "Untuk skema G-to-G EPS, proses pendaftaran dan ujian bahasa Korea (EPS-TOPIK) diselenggarakan secara resmi oleh pemerintah (KP2MI) tanpa melalui perantara swasta. Pastikan Anda memahami skema yang berlaku sebelum mendaftar.",
+      "Peluang kerja di sektor pabrik dan manufaktur di Busan mencakup operasional lini produksi, pengemasan, serta dukungan proses industri sesuai kebutuhan perusahaan mitra.",
     workCulture: [
-      "Ritme kerja cenderung cepat dan menghargai ketepatan penyelesaian tugas.",
-      "Penguasaan bahasa Korea dasar dan kesadaran keselamatan kerja di pabrik sangat penting.",
+      "Ritme kerja terstruktur dan menghargai ketepatan penyelesaian target produksi.",
+      "Kesadaran keselamatan mesin pabrik dan kerja sama antartim sangat diutamakan.",
     ],
     laborRegulations: [
-      "Upah minimum nasional ditetapkan setiap tahun oleh pemerintah Korea Selatan dan berlaku sama bagi pekerja migran formal.",
-      "Pekerja dilindungi oleh empat program jaminan sosial dan asuransi khusus pekerja asing (termasuk asuransi keberangkatan dan kepulangan).",
+      "Upah minimum nasional ditetapkan setiap tahun oleh pemerintah Korea Selatan dan berlaku setara bagi pekerja migran formal.",
+      "Jam kerja, hari libur, serta upah lembur mengikuti aturan ketenagakerjaan Korea Selatan.",
     ],
     healthAndSafety: [
-      "Standar K3 dan pengawasan mesin industri sangat ketat.",
-      "Perubahan suhu empat musim memerlukan kesiapan fisik dan perlengkapan kerja sesuai musim.",
+      "Standar K3 industri diterapkan ketat di lingkungan pabrik Busan, didukung pemeriksaan kesehatan pra-keberangkatan.",
     ],
     transportation:
-      "Sistem transportasi publik seperti kereta bawah tanah, bus antarkota, dan kereta KTX sangat terjangkau dan terintegrasi.",
+      "Busan memiliki sistem kereta bawah tanah (Busan Metro), bus kota, dan akses kereta cepat KTX yang terjangkau serta terintegrasi.",
     embassyInfo: {
       name: "Kedutaan Besar Republik Indonesia (KBRI) Seoul",
       address: "380 Yeouidaebang-ro, Yeongdeungpo-gu, Seoul 07342, Korea Selatan",
@@ -180,126 +272,8 @@ export const destinationCountries: DestinationCountry[] = [
         label: "KBRI Seoul",
         url: "https://kemlu.go.id/seoul",
       },
-      {
-        label: "KP2MI — Informasi Skema Penempatan",
-        url: "https://kp2mi.go.id/",
-      },
     ],
-    lastReviewedAt: "2026-12-20",
-  },
-  {
-    slug: "jerman",
-    name: "Jerman",
-    officialName: "Republik Federal Jerman",
-    region: "Eropa Barat",
-    heroImage: "/images/countries/jerman.jpg",
-    heroImageAlt: "Pemandangan kawasan perkotaan modern Frankfurt di Jerman",
-    programConfirmedByCompany: false,
-    shortDescription:
-      "Peluang kerja tenaga terampil di bidang keperawatan, perhotelan, gastronomi, dan teknik melalui kualifikasi bahasa serta penyetaraan kompetensi.",
-    description:
-      "Jerman membuka jalur penempatan tenaga kerja terampil internasional—terutama tenaga kesehatan/perawat serta sektor jasa teknis dan perhotelan. Kandidat umumnya memerlukan pengakuan ijazah serta sertifikat bahasa Jerman (minimal level B1/B2 sesuai profesi).",
-    generalInfo: {
-      capital: "Berlin",
-      language: "Bahasa Jerman",
-      currency: "Euro (EUR)",
-      timezone: "UTC+1 (musim dingin) / UTC+2 (musim panas)",
-      climate: "Sedang dengan empat musim",
-    },
-    jobSectors: [
-      "Tenaga Keperawatan & Kesehatan",
-      "Perhotelan & Gastronomi",
-      "Teknik & Manufaktur Terampil",
-    ],
-    workOpportunities:
-      "Penempatan ke Jerman umumnya mensyaratkan latar belakang pendidikan vokasi/keperawatan atau pengalaman relevan, penguasaan bahasa Jerman bersertifikat (Goethe/ÖSD/telc), serta kontrak kerja yang diverifikasi otoritas ketenagakerjaan Jerman.",
-    workCulture: [
-      "Kemandirian kerja, ketepatan waktu, dan pemisahan jelas antara jam kerja dan waktu istirahat sangat dihormati.",
-      "Komunikasi profesional dilakukan secara langsung, jelas, dan berbasis dokumentasi tertulis.",
-    ],
-    laborRegulations: [
-      "Kontrak kerja tunduk pada hukum ketenagakerjaan Jerman termasuk hak cuti tahunan minimal, upah standar, dan jam kerja teratur.",
-      "Pekerja wajib terdaftar dalam sistem asuransi kesehatan, pensiun, dan jaminan sosial Jerman.",
-    ],
-    healthAndSafety: [
-      "Lingkungan kerja tunduk pada standar keselamatan Eropa dan jaminan perawatan kesehatan menyeluruh.",
-    ],
-    transportation:
-      "Didukung jaringan kereta regional, S-Bahn, U-Bahn, dan trem di hampir seluruh kota besar hingga daerah penyangga.",
-    embassyInfo: {
-      name: "Kedutaan Besar Republik Indonesia (KBRI) Berlin",
-      address: "Lehrter Straße 16–17, 10557 Berlin, Jerman",
-      phone: null,
-      website: "https://kemlu.go.id/berlin",
-    },
-    officialSources: [
-      {
-        label: "KBRI Berlin",
-        url: "https://kemlu.go.id/berlin",
-      },
-      {
-        label: "Portal SISKOP2MI",
-        url: "https://siskop2mi.bp2mi.go.id/",
-      },
-    ],
-    lastReviewedAt: "2026-12-20",
-  },
-  {
-    slug: "malaysia",
-    name: "Malaysia",
-    officialName: "Malaysia",
-    region: "Asia Tenggara",
-    heroImage: "/images/countries/malaysia.jpg",
-    heroImageAlt: "Pemandangan cakrawala kota Kuala Lumpur, Malaysia",
-    programConfirmedByCompany: false,
-    shortDescription:
-      "Negara tetangga dengan kedekatan budaya dan bahasa untuk sektor manufaktur, perkebunan, konstruksi, dan layanan jasa sesuai skema resmi.",
-    description:
-      "Kedekatan geografis serta kesamaan rumpun bahasa membuat Malaysia menjadi salah satu tujuan penempatan pekerja Indonesia. Namun seluruh proses tetap wajib ditempuh melalui jalur resmi berizin (SIP2MI dan visa kerja sah) guna menjamin perlindungan hak pekerja.",
-    generalInfo: {
-      capital: "Kuala Lumpur",
-      language: "Bahasa Melayu (Bahasa Inggris digunakan luas)",
-      currency: "Ringgit Malaysia (MYR)",
-      timezone: "UTC+8 (sama dengan WITA)",
-      climate: "Tropis lembap sepanjang tahun",
-    },
-    jobSectors: [
-      "Manufaktur & Perakitan Elektronik",
-      "Perkebunan & Agrikultur",
-      "Konstruksi",
-      "Perhotelan & Jasa Kebersihan",
-    ],
-    workOpportunities:
-      "Sektor formal di Malaysia memerlukan kepatuhan terhadap kuota pekerja asing yang disetujui pemerintah Malaysia serta perjanjian kerja resmi yang disahkan sebelum keberangkatan dari Indonesia.",
-    workCulture: [
-      "Kemiripan bahasa mempermudah adaptasi awal, namun disiplin aturan perusahaan dan izin tinggal (PLKS) tetap wajib dipatuhi.",
-    ],
-    laborRegulations: [
-      "Diatur di bawah Akta Kerja 1955 Malaysia termasuk ketentuan upah minimum nasional, hari rehat mingguan, dan batasan lembur.",
-      "Pekerja wajib memiliki Pas Lawatan (Kerja Sementara) / PLKS yang sah serta perlindungan asuransi sosial (PERKESO).",
-    ],
-    healthAndSafety: [
-      "Calon pekerja wajib lulus pemeriksaan kesehatan FOMEMA setelah tiba sesuai aturan imigrasi Malaysia.",
-    ],
-    transportation:
-      "Kawasan Lembah Klang memiliki MRT, LRT, komuter, dan bus; di area industri dan perkebunan umumnya disediakan transportasi perusahaan.",
-    embassyInfo: {
-      name: "Kedutaan Besar Republik Indonesia (KBRI) Kuala Lumpur",
-      address: "No. 233 Jalan Tun Razak, 50400 Kuala Lumpur, Malaysia",
-      phone: null,
-      website: "https://kemlu.go.id/kualalumpur",
-    },
-    officialSources: [
-      {
-        label: "KBRI Kuala Lumpur",
-        url: "https://kemlu.go.id/kualalumpur",
-      },
-      {
-        label: "Portal SISKOP2MI",
-        url: "https://siskop2mi.bp2mi.go.id/",
-      },
-    ],
-    lastReviewedAt: "2026-12-20",
+    lastReviewedAt: "2026-12-21",
   },
 ];
 
