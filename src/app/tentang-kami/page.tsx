@@ -134,55 +134,27 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* 5. Bidang Layanan & Keunggulan */}
+      {/* 5. Bidang Layanan */}
       <section className="border-b border-[#DDD7CA] py-12 sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 gap-12 lg:grid-cols-12">
-            <div className="lg:col-span-6">
-              <h2 className="heading-section text-[#292A26]">Bidang Layanan</h2>
-              <div className="mt-6 space-y-4">
-                {companyProfile.services.map((service) => (
-                  <div
-                    key={service.title}
-                    className="rounded-lg border border-[#DDD7CA] bg-white p-5"
-                  >
-                    <h3 className="font-serif text-lg font-semibold text-[#292A26]">
-                      {service.title}
-                    </h3>
-                    <p className="mt-1.5 text-sm leading-relaxed text-[#5E5D57]">
-                      {service.description}
-                    </p>
-                    <p className="mt-2 text-xs font-medium text-[#4E5842]">
-                      {service.scopeNote}
-                    </p>
-                  </div>
-                ))}
+          <h2 className="heading-section text-[#292A26]">Bidang Layanan</h2>
+          <div className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-2">
+            {companyProfile.services.map((service) => (
+              <div
+                key={service.title}
+                className="rounded-xl border border-[#DDD7CA] bg-white p-6"
+              >
+                <h3 className="font-serif text-lg font-semibold text-[#292A26]">
+                  {service.title}
+                </h3>
+                <p className="mt-1.5 text-sm leading-relaxed text-[#5E5D57]">
+                  {service.description}
+                </p>
+                <p className="mt-2 text-xs font-medium text-[#4E5842]">
+                  {service.scopeNote}
+                </p>
               </div>
-            </div>
-
-            <div className="lg:col-span-6">
-              <h2 className="heading-section text-[#292A26]">
-                Keunggulan yang Dapat Diperiksa
-              </h2>
-              <div className="mt-6 space-y-4">
-                {companyProfile.strengths.map((item) => (
-                  <div
-                    key={item.title}
-                    className="rounded-lg border border-[#DDD7CA] bg-[#E8E1D5]/45 p-5"
-                  >
-                    <h3 className="font-serif text-lg font-semibold text-[#292A26]">
-                      {item.title}
-                    </h3>
-                    <p className="mt-1.5 text-sm leading-relaxed text-[#5E5D57]">
-                      {item.description}
-                    </p>
-                    <p className="mt-2 text-xs font-medium text-[#4E5842]">
-                      Dasar fakta: {item.basis}
-                    </p>
-                  </div>
-                ))}
-              </div>
-            </div>
+            ))}
           </div>
         </div>
       </section>
